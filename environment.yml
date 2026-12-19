@@ -1,0 +1,11 @@
+dependencies:
+  - python=3.10.19
+  - pip=25.3
+  - numpy=2.2.5
+  - pandas=2.3.3
+  - scipy=1.15.3
+  - matplotlib=3.10.6
+  - sympy=1.14.0
+  - pip:
+      - --index-url https://download.pytorch.org/whl/cpu
+      - torch==2.9.1
